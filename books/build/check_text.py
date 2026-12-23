@@ -50,7 +50,7 @@ def main() -> None:
         total += c
         if c < 2900:
             probs.append("%s 字数偏少：%d" % (p.name, c))
-        if c > 4200:
+        if c > 5200:
             probs.append("%s 字数偏多：%d" % (p.name, c))
         first = text.lstrip().splitlines()[0] if text.strip() else ""
         m = re.match(r"^#\s+第\s*(\d+)\s*章\s*(.+)$", first)

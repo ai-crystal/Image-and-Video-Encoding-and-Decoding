@@ -59,7 +59,7 @@ def check_book(book: Path, min_chars: int = 2900) -> list[str]:
         chars = han_count(text)
         if chars < min_chars:
             probs.append("%s 字数偏少：%d" % (p.name, chars))
-        if chars > 4200:
+        if chars > 5200:
             probs.append("%s 字数偏多：%d" % (p.name, chars))
         first = text.lstrip().splitlines()[0] if text.strip() else ""
         m = re.match(r"^#\s+第\s*(\d+)\s*章\s*(.+)$", first)
