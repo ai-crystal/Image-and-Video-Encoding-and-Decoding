@@ -4,11 +4,11 @@
 
 编码器里的每一个选择，最后都可以写成一个优化问题：在码率不超过预算的前提下，让失真尽可能小。率失真函数给出这个问题的理论下界，拉格朗日乘子把约束问题变成可以用 $D+\lambda R$ 逐块比较的决策规则，变换、量化、熵编码、运动估计则是把这个规则落到整数运算上的四套工具。
 
-全册二十章，分五编。数学原理篇从信息论与率失真理论讲到 KLT 与 DCT、Lloyd–Max 量化、算术编码与 ANS、光流与运动场、率失真优化；变换、滤波与感知篇讲整数变换、小波与 JPEG 2000、环路滤波、方向变换与感知量化；预测与熵编码篇讲帧内预测、高级运动工具、CABAC 与现代概率模型；标准与系统篇剖析 H.264、HEVC、VVC、AV1 与码率控制；扩展与前沿篇讲可伸缩、多视点、360 度、点云与学习型编码。
+全册二十章，分五编。数学原理篇从信息论与率失真理论讲到 KLT 与 DCT、Lloyd–Max 量化、算术编码与 ANS、光流与运动场、率失真优化；变换、滤波与感知篇讲整数变换、小波与 JPEG 2000、环路滤波、方向变换与感知量化；预测与熵编码篇讲帧内预测、高级运动工具、CABAC 与现代概率模型；标准与系统篇剖析 H.264、HEVC、VVC、AV1 与码率控制；扩展与前沿篇讲可伸缩、多视点、360 度、点云与学习型编码。每一章末尾另有一节把同一套数学对到音频上，包括 MDCT 与 TDAC、感知量化、Rice 码与区间编码、基音与长时预测、AAC 与 Opus、神经音频编码。
 
 共 20 章
 
-[从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Image-Video-Codec/output/v2-pro.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
+[从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Image-and-Video-Encoding-and-Decoding/output/v2-pro.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
 ## 目录
 

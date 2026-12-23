@@ -4,11 +4,11 @@
 
 一段 1080p 的视频，一秒钟的原始数据就有 746 Mbit/s，而同样的画面经过编码只要几 Mbit/s 到几十 Mbit/s。省下来的部分并没有消失，它们本来就藏在相邻像素的相似、前后帧的重复、符号概率的偏斜，以及人眼察觉不到的细节里。这本书要做的，是把这些藏起来的地方一处处指出来，再把编码器里每个方框在做什么讲清楚。
 
-全册十七章，分四编。第一编讲为什么能压、压的是什么、怎样衡量压得好不好；第二编把颜色空间、变换、量化、熵编码、预测与运动补偿六件基本工具逐一拆开；第三编沿着 JPEG、H.261、MPEG、H.264、HEVC、VVC 与 AV1 的顺序看标准怎样把这些工具组装起来；第四编讲码流怎样封装传输、码率怎样控制，以及学习型编码带来的变化。每章从一道算术题或一个具体现象讲起，配可以亲手算的小例子和由代码绘制的插图，不设习题，也不要求读者事先学过信息论。
+全册十七章，分四编。第一编讲为什么能压、压的是什么、怎样衡量压得好不好；第二编把颜色空间、变换、量化、熵编码、预测与运动补偿六件基本工具逐一拆开；第三编沿着 JPEG、H.261、MPEG、H.264、HEVC、VVC 与 AV1 的顺序看标准怎样把这些工具组装起来；第四编讲码流怎样封装传输、码率怎样控制，以及学习型编码带来的变化。每章从一道算术题或一个具体现象讲起，配可以亲手算的小例子和由代码绘制的插图，不设习题，也不要求读者事先学过信息论。每一章末尾另有一节讲音频里的对应物：从 PCM 采样、听觉掩蔽，到 MDCT、按掩蔽阈值量化、LPC 与基音预测、AAC 与 Opus。
 
 共 17 章
 
-[从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Image-Video-Codec/output/v1-intro.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
+[从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Image-and-Video-Encoding-and-Decoding/output/v1-intro.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
 ## 目录
 

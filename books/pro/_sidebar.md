@@ -36,4 +36,4 @@
 - **附录**
   - [术语中英对照](/books/pro/appendix/glossary.md)
 
-- [下载 PDF](https://ai-crystal.github.io/Image-Video-Codec/output/v2-pro.pdf ':ignore')
+- [下载 PDF](https://ai-crystal.github.io/Image-and-Video-Encoding-and-Decoding/output/v2-pro.pdf ':ignore')

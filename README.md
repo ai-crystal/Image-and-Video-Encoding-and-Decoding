@@ -12,7 +12,7 @@
 
 作者：Dr. Dezeming　·　2026
 
-**在线阅读**：[在线阅读站](https://ai-crystal.github.io/Image-Video-Codec/)　·　**仓库**：[GitHub 仓库](https://github.com/ai-crystal/Image-Video-Codec)
+**在线阅读**：[在线阅读站](https://ai-crystal.github.io/Image-and-Video-Encoding-and-Decoding/)　·　**仓库**：[GitHub 仓库](https://github.com/ai-crystal/Image-and-Video-Encoding-and-Decoding)
 
 ## 分册
 
