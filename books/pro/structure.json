@@ -1,0 +1,84 @@
+{
+ "front": [
+  {
+   "file": "front/titlepage.md",
+   "kind": "title"
+  },
+  {
+   "file": "front/copyright.md",
+   "kind": "plain"
+  },
+  {
+   "file": "front/preface.md",
+   "kind": "plain"
+  },
+  {
+   "file": "@toc",
+   "kind": "toc"
+  }
+ ],
+ "parts": [
+  {
+   "file": "front/part1.md",
+   "title": "第一编　数学原理篇",
+   "chapters": [
+    "ch01",
+    "ch02",
+    "ch03",
+    "ch04",
+    "ch05",
+    "ch06"
+   ]
+  },
+  {
+   "file": "front/part2.md",
+   "title": "第二编　变换、滤波与感知篇",
+   "chapters": [
+    "ch07",
+    "ch08",
+    "ch09",
+    "ch10"
+   ]
+  },
+  {
+   "file": "front/part3.md",
+   "title": "第三编　预测与熵编码篇",
+   "chapters": [
+    "ch11",
+    "ch12",
+    "ch13",
+    "ch14"
+   ]
+  },
+  {
+   "file": "front/part4.md",
+   "title": "第四编　标准与系统篇",
+   "chapters": [
+    "ch15",
+    "ch16",
+    "ch17",
+    "ch18"
+   ]
+  },
+  {
+   "file": "front/part5.md",
+   "title": "第五编　扩展与前沿篇",
+   "chapters": [
+    "ch19",
+    "ch20"
+   ]
+  }
+ ],
+ "appendix": [
+  {
+   "file": "appendix/glossary.md",
+   "kind": "appendix"
+  }
+ ],
+ "back": [
+  {
+   "file": "front/postscript.md",
+   "kind": "plain"
+  }
+ ]
+}

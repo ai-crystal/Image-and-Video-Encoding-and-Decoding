@@ -1,0 +1,7 @@
+_private/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+Thumbs.db
+books/build/__pycache__/

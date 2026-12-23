@@ -1,0 +1,75 @@
+{
+ "front": [
+  {
+   "file": "front/titlepage.md",
+   "kind": "title"
+  },
+  {
+   "file": "front/copyright.md",
+   "kind": "plain"
+  },
+  {
+   "file": "front/preface.md",
+   "kind": "plain"
+  },
+  {
+   "file": "@toc",
+   "kind": "toc"
+  }
+ ],
+ "parts": [
+  {
+   "file": "front/part1.md",
+   "title": "第一编　认识压缩",
+   "chapters": [
+    "ch01",
+    "ch02",
+    "ch03",
+    "ch04"
+   ]
+  },
+  {
+   "file": "front/part2.md",
+   "title": "第二编　基本工具",
+   "chapters": [
+    "ch05",
+    "ch06",
+    "ch07",
+    "ch08",
+    "ch09",
+    "ch10"
+   ]
+  },
+  {
+   "file": "front/part3.md",
+   "title": "第三编　标准与系统",
+   "chapters": [
+    "ch11",
+    "ch12",
+    "ch13",
+    "ch14"
+   ]
+  },
+  {
+   "file": "front/part4.md",
+   "title": "第四编　码流与前沿",
+   "chapters": [
+    "ch15",
+    "ch16",
+    "ch17"
+   ]
+  }
+ ],
+ "appendix": [
+  {
+   "file": "appendix/glossary.md",
+   "kind": "appendix"
+  }
+ ],
+ "back": [
+  {
+   "file": "front/postscript.md",
+   "kind": "plain"
+  }
+ ]
+}
